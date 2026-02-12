@@ -1,0 +1,226 @@
+<!-- BEGIN: Main HTML Document --><!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Happy Valentine's Day, Sayang!</title>
+<!-- Load Tailwind CSS v3 with plugins -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Load Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&amp;family=Nunito:wght@400;600;700;800&amp;family=Pacifico&amp;family=Sacramento&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind Configuration for Custom Colors/Fonts -->
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Nunito', 'sans-serif'],
+            script: ['Sacramento', 'cursive'],
+            display: ['Pacifico', 'cursive'],
+          },
+          colors: {
+            'romance-pink': '#FFF0F5',
+            'deep-red': '#D32F2F',
+            'hot-pink': '#E91E63',
+            'soft-red': '#ff6b6b',
+          },
+          boxShadow: {
+            'soft': '0 10px 40px -10px rgba(0,0,0,0.1)',
+            'card': '0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03)',
+          }
+        }
+      }
+    }
+  </script>
+<!-- Custom CSS for specific styling needs -->
+<style data-purpose="custom-styles">
+    body {
+      /* Soft pastel pink gradient background */
+      background: linear-gradient(to bottom, #FFF0F5, #FFC0CB);
+      min-height: 100vh;
+      overflow-x: hidden; /* Prevent horizontal scroll from rotated elements */
+    }
+
+    /* Floating animation for decorative elements */
+    @keyframes float {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+      100% { transform: translateY(0px); }
+    }
+    .floating-element {
+      animation: float 4s ease-in-out infinite;
+    }
+
+    /* Idle float for all images */
+    @keyframes idle-float {
+      0% { translate: 0 0; }
+      50% { translate: 0 -6px; }
+      100% { translate: 0 0; }
+    }
+    img {
+      animation: idle-float 5s ease-in-out infinite;
+      will-change: translate;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      img { animation: none; }
+    }
+
+    /* Polaroid rotation classes */
+    .rotate-left { transform: rotate(-3deg); }
+    .rotate-right { transform: rotate(3deg); }
+    .rotate-slight-right { transform: rotate(1.5deg); }
+    
+    /* Hover effect for polaroids to straighten them */
+    .polaroid-card {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .polaroid-card:hover {
+      transform: scale(1.05) rotate(0deg);
+      z-index: 10;
+      box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    }
+  
+    @keyframes pulse-custom { 0% { transform: scale(1); } 50% { transform: scale(1.05); } 100% { transform: scale(1); } }
+    .animate-pulse-custom { animation: pulse-custom 2s infinite ease-in-out; }
+    .animate-float-emoji { animation: float 3s ease-in-out infinite; }
+</style>
+</head>
+<body class="font-sans text-[#333333] antialiased selection:bg-pink-200 bg-opacity-50" style="background: linear-gradient(to bottom, #FFF0F5, #FFC0CB), url('https://www.transparenttextures.com/patterns/cubes.png'); background-blend-mode: overlay;">
+<!-- BEGIN: Page Container -->
+<main class="relative w-full max-w-4xl mx-auto px-4 py-8 sm:px-6 lg:px-8">
+<!-- Decorative Corner Florals (Fixed/Absolute Background) -->
+<!-- Left Middle Floral -->
+<div class="absolute top-[20%] -left-16 w-32 md:w-48 opacity-80 pointer-events-none hidden lg:block">
+<img alt="Side Roses" class="w-full" src="img/2.png"/>
+</div>
+<!-- Right Middle Floral -->
+<div class="absolute top-[25%] -right-16 w-24 md:w-32 opacity-80 pointer-events-none hidden lg:block">
+<img alt="Side Roses" class="w-full" src="img/3.png"/>
+</div>
+<!-- BEGIN: Header Section -->
+<header class="text-center relative mb-12">
+<!-- Top Floral Arrangement -->
+<div class="relative -z-100 mx-auto w-full max-w-xs mb-[-40px]">
+<img alt="Floral Decoration" class="w-full object-contain mx-auto" src="img/1.png"/>
+</div>
+<!-- Profile Image Container -->
+<div class="relative z-20 mx-auto w-32 h-32 md:w-40 md:h-40 rounded-full border-4 border-white shadow-lg overflow-hidden bg-white mb-6 flex items-center justify-center">
+<img alt="Profile" class="w-full h-full object-cover" src="img/pp.jpg"/>
+</div>
+<!-- Main Heading -->
+<h1 class="text-3xl md:text-5xl font-bold text-gray-900 mb-2 drop-shadow-md" style="text-shadow: 2px 2px 4px rgba(255,255,255,0.8);">
+        Happy Valentine's Day, <span class="font-script text-[#E91E63] text-[2.5rem] md:text-5xl ml-2">Sayang!</span>
+</h1>
+<!-- Subtitle -->
+<div class="flex items-center justify-center gap-2 text-gray-600 text-sm md:text-base font-medium">
+<span class="text-pink-500">🌹</span>
+<p>A special letter for my favorite person</p>
+<span class="text-pink-500">🌹</span>
+</div>
+</header><div class="absolute top-10 left-10 text-2xl animate-bounce" style="animation-duration: 3s; opacity: 0.6;">🌸</div><div class="absolute top-40 right-20 text-3xl animate-bounce" style="animation-duration: 4s; opacity: 0.5;">🌹</div><div class="absolute top-[60%] left-5 text-xl floating-element" style="opacity: 0.7;">🌸</div><div class="absolute top-[80%] right-10 text-2xl floating-element" style="opacity: 0.6; animation-delay: 1s;">🌹</div>
+<!-- END: Header Section -->
+<!-- BEGIN: Favorite Moments Section -->
+<section class="mb-16">
+<h2 class="text-center text-xl font-bold text-gray-800 mb-8">Our Favorite Moments</h2>
+<div class="flex flex-col md:flex-row justify-center items-center gap-6 md:gap-8 pt-4 pb-8">
+<!-- Moment 1 -->
+<div class="polaroid-card bg-white p-[12px] pb-[45px] shadow-lg rotate-[-4deg] w-64 transform origin-center transition-transform duration-300 hover:rotate-0 hover:scale-105 hover:z-20">
+<div class="w-full h-56 bg-pink-50 mb-4 overflow-hidden rounded-sm">
+<img alt="Favorite 1" class="w-full h-full object-cover" src="img/f1.jpg"/>
+</div>
+<p class="text-center font-script text-2xl text-gray-700">Pantaiii</p>
+</div>
+<!-- Moment 2 -->
+<div class="polaroid-card bg-white p-[12px] pb-[45px] shadow-lg rotate-[3deg] w-64 transform origin-center z-10 transition-transform duration-300 hover:rotate-0 hover:scale-105 hover:z-20">
+<div class="w-full h-56 bg-pink-50 mb-4 overflow-hidden rounded-sm">
+<img alt="Favorite 2" class="w-full h-full object-cover" src="img/f2.jpg"/>
+</div>
+<p class="text-center font-script text-2xl text-gray-700">Photobox</p>
+</div>
+<!-- Moment 3 -->
+<div class="polaroid-card bg-white p-[12px] pb-[45px] shadow-lg rotate-[-2deg] w-64 transform origin-center transition-transform duration-300 hover:rotate-0 hover:scale-105 hover:z-20">
+<div class="w-full h-56 bg-pink-50 mb-4 overflow-hidden rounded-sm">
+<img alt="Favorite 3" class="w-full h-full object-cover" src="img/f3.jpg"/>
+</div>
+<p class="text-center font-script text-2xl text-gray-700">Baliii</p>
+</div>
+</div>
+</section>
+<!-- END: Favorite Moments Section -->
+<!-- BEGIN: Letter Section -->
+<section class="relative mb-16 px-4">
+<!-- Main Card Container -->
+<div class="relative bg-white shadow-soft p-8 md:p-12 max-w-2xl mx-auto border border-pink-100 rounded-[20px]">
+<!-- Decorative Corner Images (Inside Card) -->
+<div class="absolute -top-6 -left-6 w-14 md:w-24 z-10 floating-element">
+<img alt="Flowers" class="w-full drop-shadow-md" src="img/3.png"/>
+</div>
+<div class="absolute -bottom-4 -right-4 w-24 md:w-32 z-10 floating-element" style="animation-delay: 1s;">
+</div>
+<!-- Letter Content -->
+<div class="relative z-0">
+<div class="mb-6 border-b-2 border-pink-200 pb-2 inline-block"><span style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 2px; color: #D32F2F; font-weight: 700; font-family: 'Nunito', sans-serif;">Dear My Love</span></div>
+<div class="space-y-6 text-gray-700 leading-relaxed font-medium text-lg"><p>
+              Happy Valentine <span class="font-script text-[#E91E63] text-[2.5rem]">sayang</span>, may our love continue to grow stronger!
+            </p>
+<p class="italic text-gray-600">
+              "Terima kasih udah selalu ada, udah nyemangatin, dan udah mau saling bantu satu sama lain."
+            </p>
+<p>
+              Tetap saling support terus yaaa <span class="font-script text-[#E91E63] text-[2.5rem]">babi</span> . ❤️
+            </p></div>
+<!-- Sign-off -->
+<div class="mt-12 text-right">
+<p class="text-sm text-gray-500 mb-1">With all my heart,</p>
+<p class="font-script text-[2.5rem] text-[#E91E63] mt-2">Asen Ganteng ♡</p>
+</div>
+</div>
+<img alt="Floral Corner" src="img/2.png" style="position: absolute; bottom: -20px; right: -20px; width: 80px; z-index: 20;"/>
+</section>
+<!-- END: Letter Section -->
+<!-- BEGIN: Stats Grid Section -->
+<section class="mb-20 max-w-3xl mx-auto">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4"><!-- Stat 1 -->
+<div class="bg-white rounded-xl shadow-sm p-4 text-center hover:shadow-md transition-shadow">
+<div class="text-[40px] mb-2 animate-float-emoji">❤️</div>
+<div class="text-xs font-bold text-gray-400 uppercase tracking-wide mb-1">Days Together</div>
+<div class="font-bold text-gray-800">997 Days Together</div>
+</div>
+<!-- Stat 2 -->
+<div class="bg-white rounded-xl shadow-sm p-4 text-center hover:shadow-md transition-shadow">
+<div class="text-[40px] mb-2 animate-float-emoji">🥰</div>
+<div class="text-xs font-bold text-gray-400 uppercase tracking-wide mb-1">Smiles Given</div>
+<div class="font-bold text-gray-800">9999++ Smiles Given</div>
+</div>
+<!-- Stat 3 -->
+<div class="bg-white rounded-xl shadow-sm p-4 text-center hover:shadow-md transition-shadow">
+<div class="text-[40px] mb-2 animate-float-emoji">🍽️</div>
+<div class="text-xs font-bold text-gray-400 uppercase tracking-wide mb-1">Food Dates</div>
+<div class="font-bold text-gray-800">Makan Sapi Sepuasnya Menyusul</div>
+</div>
+<!-- Stat 4 -->
+<div class="bg-white rounded-xl shadow-sm p-4 text-center hover:shadow-md transition-shadow">
+<div class="text-[40px] mb-2 animate-float-emoji">💞</div>
+<div class="text-xs font-bold text-gray-400 uppercase tracking-wide mb-1">Future Goals</div>
+<div class="font-bold text-gray-800">1M pertama sebelum umur 30 tahun, gas?</div>
+</div></div>
+</section>
+<!-- END: Stats Grid Section -->
+<!-- BEGIN: Footer Section -->
+
+<!-- END: Footer Section -->
+<!-- Bottom Page Corner Decorations (Fixed) -->
+
+</div>
+<div class="fixed bottom-0 right-0 w-32 md:w-64 z-[-1]">
+
+</div>
+</main>
+<!-- END: Page Container -->
+</body></html>
+
+
+
+
